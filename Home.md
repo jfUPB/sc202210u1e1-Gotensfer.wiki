@@ -78,7 +78,7 @@ M=D   // y guardarlo.
 
 ```
 @24576  // Apuntar a la dirección del input
-D=M     // y guardar el input.
+D=M     // y preparar el input en D.
 @70     // Preparar el valor de 70 para la operación
 D=D-A   // de, código en input - código de la tecla F, donde si el resultado da 0 significa que el input es la tecla F.
 @27     // Apunto al 'else if (RAM[24576] == 67)' 
@@ -121,7 +121,7 @@ _Nótese que para la implementación del caso con la tecla C, hay unos cambios p
 
 ```
 @24576  // Apuntar a la dirección del input
-D=M     // y guardar el input.
+D=M     // y preparar el input en D.
 @67     // Preparar el valor de 67 para la operación
 D=D-A   // de, código en input - código de la tecla C, donde si el resultado da 0 significa que el input es la tecla C.
 @4     // Apunto al inicio del ciclo principal 
