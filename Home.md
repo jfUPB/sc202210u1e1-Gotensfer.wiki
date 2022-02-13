@@ -3,6 +3,8 @@
 
 
 ***
+***
+
 Representación del programa en lenguaje de alto nivel
 
 ```
@@ -76,7 +78,7 @@ M=D   // y guardarlo.
 @24576  // Apuntar a la dirección del input
 D=M     // y guardar el input.
 @70     // Preparar el valor de 70 para la operación
-D=D-A   // de, código en input - código de la tecla F, donde si el resultado da 0 significa que tengo el input es la tecla F.
+D=D-A   // de, código en input - código de la tecla F, donde si el resultado da 0 significa que el input es la tecla F.
 @27     // Apunto al 'else if (RAM[24576] == 67)' 
 D;JNE   // y salto si encuentro que no tengo la tecla F
 ```
@@ -105,10 +107,39 @@ M=-1  // Guardar un -1 en el pixel correcto
 ```
 @2     // Apuntar a pixActual
 M=M+1  // y guardar lo que ya esté en pixActual + 1, es decir guardar la dirección del pixel siguiente.
-@14    // Apuntar a 'while (pixActual <= 24575)'
+@14    // Apuntar al 'while (pixActual <= 24575) correspondiente'
 0;JMP  // y saltar.
 ```
 
+Nótese que para la implementación del caso con la tecla C, hay unos cambios pequeños, sin embargo se sigue la misma estructura usada en el caso de la tecla F
+
+``if (RAM[24576] == 67)``
+
+```
+@24576  // Apuntar a la dirección del input
+D=M     // y guardar el input.
+@70     // Preparar el valor de 67 para la operación
+D=D-A   // de, código en input - código de la tecla C, donde si el resultado da 0 significa que el input es la tecla C.
+@27     // Apunto al 'else if (RAM[24576] == 67)' 
+D;JNE   // y salto si encuentro que no tengo la tecla C
+```
+
+``RAM[pixActual] = 0;``
+
+```
+@2    // Apuntar a pixActual
+A=M   // y preparar la dirección guardada ahí en D.
+M=0  // Guardar un 0 en el pixel correcto
+```
+
+``pixActual++;``
+
+```
+@2     // Apuntar a pixActual
+M=M+1  // y guardar lo que ya esté en pixActual + 1, es decir guardar la dirección del pixel siguiente.
+@33    // Apuntar al 'while (pixActual <= 24575) correspondiente'
+0;JMP  // y saltar.
+```
 
 
 
