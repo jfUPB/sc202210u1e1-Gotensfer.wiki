@@ -33,6 +33,9 @@ while (true)
    }
 ```
 
+
+***
+
 La traducción en Bajo nivel de cada parte del alto nivel es el siguiente:
 
 ``pixInicial = 16384;``
@@ -53,7 +56,7 @@ M=D      // y guardarlo.
 @4          // Apuntar al inicio del ciclo
 D;JGT       // y saltar si se cumple que ya terminamos de llenar la pantalla
 
-//Al ocurrir 'if (RAM[24576] == 67' 
+//Al ocurrir 'if (RAM[24576] == 67)' 
 @4         // Apuntar al inicio del ciclo
 D;JNE      // y saltar si detectamos que no estaba la C en el input
 
@@ -110,16 +113,18 @@ M=M+1  // y guardar lo que ya esté en pixActual + 1, es decir guardar la direcc
 0;JMP  // y saltar.
 ```
 
-Nótese que para la implementación del caso con la tecla C, hay unos cambios pequeños, sin embargo se sigue la misma estructura usada en el caso de la tecla F
+***
+
+_Nótese que para la implementación del caso con la tecla C, hay unos cambios pequeños, sin embargo se sigue la misma estructura usada en el caso de la tecla F_
 
 ``if (RAM[24576] == 67)``
 
 ```
 @24576  // Apuntar a la dirección del input
 D=M     // y guardar el input.
-@70     // Preparar el valor de 67 para la operación
+@67     // Preparar el valor de 67 para la operación
 D=D-A   // de, código en input - código de la tecla C, donde si el resultado da 0 significa que el input es la tecla C.
-@27     // Apunto al 'else if (RAM[24576] == 67)' 
+@4     // Apunto al inicio del ciclo principal 
 D;JNE   // y salto si encuentro que no tengo la tecla C
 ```
 
