@@ -146,5 +146,9 @@ M=M+1  // y guardar lo que ya esté en pixActual + 1, es decir guardar la direcc
 ```
 
 
+***
+_¡Gracias por leer!_
+
+
 
 
