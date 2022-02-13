@@ -100,7 +100,7 @@ D;JGT  // y salto si encuentro que ya llegue al final de la pantalla
 
 ```
 @2    // Apuntar a pixActual
-A=M   // y preparar la dirección guardada ahí en D.
+A=M   // y preparar la dirección guardada ahí en A.
 M=-1  // Guardar un -1 en el pixel correcto
 ```
 
@@ -132,7 +132,7 @@ D;JNE   // y salto si encuentro que no tengo la tecla C
 
 ```
 @2    // Apuntar a pixActual
-A=M   // y preparar la dirección guardada ahí en D.
+A=M   // y preparar la dirección guardada ahí en A.
 M=0  // Guardar un 0 en el pixel correcto
 ```
 
