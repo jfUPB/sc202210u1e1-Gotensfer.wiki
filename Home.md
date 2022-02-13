@@ -5,8 +5,6 @@
 ***
 Representación del programa en lenguaje de alto nivel
 
-![](https://github.com/jfUPB/sc202210u1e1-Gotensfer/blob/master/AltoNivelExplicaci%C3%B3n.PNG)
-
 ```
 pixInicial = 16384;
 
