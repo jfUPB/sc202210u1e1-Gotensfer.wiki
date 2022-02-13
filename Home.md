@@ -31,7 +31,6 @@ while (true)
             }
          }
    }
-
 ```
 
 La traducción en Bajo nivel de cada parte del alto nivel es el siguiente:
